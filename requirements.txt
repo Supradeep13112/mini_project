@@ -1,0 +1,7 @@
+streamlit
+langchain==0.1.16
+langchain-community==0.0.34
+chromadb==0.4.24
+sentence-transformers
+pandas
+pypdf
